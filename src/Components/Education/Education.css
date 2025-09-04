@@ -1,0 +1,17 @@
+/* Education Styling */
+.Education{
+  flex: 1;
+  flex-basis: 300px;
+}
+.middle{
+  position: relative;
+}
+.middle::before{
+  top: 30%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 5rem;
+}
+.p-bottom-1{
+  padding-bottom: 1rem;
+}

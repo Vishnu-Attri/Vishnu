@@ -1,0 +1,73 @@
+/* Contactme styling form section */
+form {
+  flex: 2;
+  flex-basis: 300px;
+}
+.Info {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+}
+.detail {
+  background: var(--surface-clr);
+  padding: 1.5rem;
+  border-radius: 1rem 1rem 0 0;
+  border: 2px solid rgba(123, 123, 123, 0.2);
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  height: 100%;
+  aspect-ratio: 1;
+}
+.detail h6 {
+  font-size: 1.5rem;
+  text-align: start;
+}
+.select,
+.input-field::placeholder {
+  color: gray;
+}
+/* Address section styling */
+.bg-header {
+  background: var(--accent-clr);
+  padding: 2rem;
+  border-radius: 0 0 1rem 1rem;
+}
+.bg-header h5 {
+  font-size: 1.5rem;
+}
+.input-container {
+  flex: 1;
+}
+.input-field {
+  width: 100%;
+  background: var(--surface-clr);
+  border: 1px solid rgba(123, 123, 123, 0.2);
+  color: var(--text-primery-clr);
+  padding: 1rem;
+  border-radius: 1rem;
+  margin-top: 0.5rem;
+}
+.input-field:focus {
+  outline: 1px solid var(--accent-clr);
+}
+label {
+  font-size: 0.9rem;
+  color: var(--text-primery-clr);
+}
+
+textarea {
+  resize: none;
+}
+.green-inverse
+
+{
+  background: var(--accent-clr);
+  border: 0.1rem solid var(--background-clr);
+  color: var(--fixed-clr);
+}
+.icon-container:hover.black-inverse {
+  color: var(--background-clr);
+  background: transparent;
+}

@@ -1,0 +1,48 @@
+/* headline style -section */
+.headline{
+  background: var(--accent-clr);
+  width: 100%;
+}
+.moving-text::-webkit-scrollbar{
+  display: none;
+}
+.moving-text{
+  padding-block:1rem;
+  white-space: nowrap;
+  overflow: auto;
+}
+.container{
+  display: inline-block;
+  animation:Slide-left 12s linear infinite
+}
+.container h5{
+  font-size: 2.2rem;
+  display: inline-block;
+  color: var(--fixed-clr);
+  margin-right: 3rem;
+}
+.container .star{
+  font-size: 1.5rem;
+  margin-right: 3rem;
+}
+
+
+/* headline animation style */
+@keyframes Slide-left {
+  100%{
+    transform: translateX(-100%);
+  }
+}
+
+/* media quaries section */
+
+@media screen and (max-width:768px) {
+  .container h5{
+    font-size: 1.5rem;
+    margin-right: 2rem;
+  }
+  .container .star{
+    font-size: 1.2rem;
+    margin-right: 2rem;
+  }
+}
